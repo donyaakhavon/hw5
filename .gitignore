@@ -1,5 +1,16 @@
-*.o
+# ignore test suites
 hw5_tests/
+
+# ignore compiled binaries
+*.o
+*.out
+*.exe
+*.gch
 wordle-driver
 schedwork-driver
+
+# ignore temporary files
+*~
+*.swp
+.DS_Store
 
